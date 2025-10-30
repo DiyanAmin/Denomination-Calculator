@@ -12,7 +12,7 @@ def TheProccess():
     fiveHUND=int((amountNum%2000)/500)
     oneHUND=int((amountNum%500)/100)
 
-    msg.showinfo('Denominations',f'You need\n{twoK} ₹2000 notes\n{fiveHUND} ₹500 notes\n{oneHUND} ₹100 notes')
+    msg.showinfo('Denominations',f'You need\n{twoK} ₹2000 notes\n\n{fiveHUND} ₹500 notes\n\n{oneHUND} ₹100 notes')
 
 amount=tk.Entry(r)
 amount.pack(pady=10)
